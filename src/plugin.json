@@ -1,0 +1,9 @@
+{
+  "id": "starfall",
+  "name": "Starfall",
+  "version": "1.0.0",
+  "api": 1,
+  "author": "jessenic",
+  "assembly": "Jessenic.Starfall",
+  "description": "Catch the falling stars, dodge the rocks."
+}

@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Starfall: catch the falling stars, a game among the console's in Silverdash360's Games. -->
+  <PropertyGroup>
+    <PluginId>starfall</PluginId>
+    <AssemblyName>Jessenic.Starfall</AssemblyName>
+    <RootNamespace>StarfallPlugin</RootNamespace>
+  </PropertyGroup>
+  <Import Project="Plugin.targets" />
+</Project>
