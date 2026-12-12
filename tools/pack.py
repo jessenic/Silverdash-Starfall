@@ -37,7 +37,7 @@ manifest = {
     'icon': 'icon.png',
     'minSilverdash': '1.0',
     'license': 'PolyForm-Noncommercial-1.0.0',
-    'homepage': 'https://github.com/jessenic/starfall',
+    'homepage': 'https://github.com/jessenic/Silverdash-Starfall',
 }
 with open(os.path.join(DIST, 'silverdash-app.json'), 'w', encoding='utf-8', newline='\n') as f:
     json.dump(manifest, f, indent=2)
