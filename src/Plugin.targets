@@ -13,7 +13,7 @@
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
     <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
-    <Silverdash360Bin Condition="'$(Silverdash360Bin)' == ''">$(MSBuildThisFileDirectory)..\..\Silverdash360\src\Silverdash360.Avalonia\bin\$(Configuration)\net10.0\</Silverdash360Bin>
+    <Silverdash360Bin Condition="'$(Silverdash360Bin)' == ''">$(MSBuildThisFileDirectory)..\..\Silverdash360\src\Silverdash360\bin\$(Configuration)\net10.0\</Silverdash360Bin>
     <Silverdash360Bin Condition="!HasTrailingSlash('$(Silverdash360Bin)')">$(Silverdash360Bin)\</Silverdash360Bin>
     <PluginLayout>$(MSBuildProjectDirectory)\bin\$(Configuration)\Plugins\$(PluginId)\</PluginLayout>
   </PropertyGroup>

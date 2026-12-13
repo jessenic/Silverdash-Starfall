@@ -18,7 +18,7 @@ Starfall builds against Silverdash360's own build. Clone [Silverdash360](https:/
 beside this repository and build it first (its `AVALONIA.md` has what that needs):
 
 ```
-dotnet build -c Release ..\Silverdash360\src\Silverdash360.Avalonia
+dotnet build -c Release ..\Silverdash360\src\Silverdash360
 dotnet build -c Release src
 python tools/pack.py
 ```
