@@ -27,7 +27,7 @@ python tools/pack.py
 the package, the manifest and the icon. A release is those three files, uploaded with the version as its tag:
 
 ```
-gh release create v1.0.0 dist/* --title "Starfall 1.0.0"
+gh release create v1.0.1 dist/* --title "Starfall 1.0.1"
 ```
 
 The game is the Xbox 360 Homebrew App Development Kit's StarfallApp sample, made a plugin. Its sounds are made in
